@@ -1436,6 +1436,159 @@ export const articles: JournalArticle[] = [
     ],
   },
 
+  // ── NOVEMBER ───────────────────────────────────────────────────────────────
+
+  {
+    slug: 'turtle-season-kzn-coast',
+    title: "Turtle Season: The Night Drive That Changes Everything",
+    category: 'Wildlife',
+    excerpt: "Every November, loggerhead and leatherback turtles haul themselves up the beaches of the iSimangaliso Wetland Park to nest — one of the most extraordinary wildlife events in Africa, two and a half hours north of Umhlanga.",
+    coverImage: 'https://pub-c515ece99fde425db8502f06def905f9.r2.dev/wp-content/uploads/2023/08/1-3.jpg',
+    publishedAt: '2026-11-14',
+    readingTime: 5,
+    body: [
+      {
+        type: 'p',
+        text: "The guide cuts the lights and you roll slowly down a sand track in absolute dark. Somewhere ahead, on a beach that has looked the same for a hundred million years, a loggerhead turtle the size of a coffee table is pulling herself out of the Indian Ocean to lay eggs. The iSimangaliso Wetland Park night turtle tours are one of those wildlife experiences that feel genuinely improbable right up until they are happening — and then feel like the most obvious thing in the world. November is when they begin.",
+      },
+      {
+        type: 'h2',
+        text: 'The Two Species',
+      },
+      {
+        type: 'p',
+        text: "The KwaZulu-Natal north coast is the primary nesting ground in Africa for two of the ocean's most ancient animals. Loggerhead turtles (Caretta caretta) — powerful, wide-headed, and rust-brown — nest in numbers along these beaches from November through January, returning to the same stretch of shore where they were born, often after journeys of several thousand kilometres. Leatherback turtles (Dermochelys coriacea) — the largest reptile on Earth, reaching up to 900 kg — also nest here, in smaller numbers but to no less dramatic effect. Seeing either species at close range on a guided beach walk at night is something most people describe as a turning point. The scale alone is arresting; the ancientness of the whole situation stops you properly.",
+      },
+      {
+        type: 'h2',
+        text: 'The iSimangaliso Wetland Park',
+      },
+      {
+        type: 'p',
+        text: "Africa's first UNESCO World Heritage Site is about 2.5 hours north of Umhlanga along the N2 — close enough for a long day trip, better as a two-night stay. The park encompasses Lake St Lucia, the iSimangaliso estuary, the Sodwana Bay reefs, and the stretch of wilderness beach where the turtles nest. The town of St Lucia — small, low-key, and completely oriented toward the bush and the sea — is the base. The night turtle tours depart from Bhanga Nek, the most accessible nesting beach, and are run by KZN Wildlife-registered operators with strict protocols: no white lights on the beach, strict group sizes, guides who know the animals by season and habit.",
+      },
+      {
+        type: 'tip',
+        label: 'Book well ahead',
+        text: "Turtle tour places are limited by regulation — group sizes are capped to protect the nesting turtles — and the November slots go quickly. Book your guided tour before you book your accommodation in St Lucia. The tours typically depart around 9 pm and return near midnight. Warm layers for the drive back.",
+      },
+      {
+        type: 'h2',
+        text: 'What the Tour Involves',
+      },
+      {
+        type: 'p',
+        text: "You drive in convoy to the nesting beach and wait in the dark — sometimes for twenty minutes, sometimes longer — until a scout locates a female on the beach. The timing is deliberate: approaching too early disturbs the turtle before she has begun laying; once she is in the laying trance, she is calm and largely oblivious to quiet human observers. The guide positions the group and uses a red-filtered torch to show you the eggs dropping — white, round, the size of ping-pong balls — into the chamber she has excavated with her back flippers. The count typically reaches eighty to a hundred and twenty before she begins covering them. Then she turns, orients herself by the horizon light off the sea, and heads back down the beach. The whole thing takes about an hour and leaves a silence in the group that no one seems to want to break.",
+      },
+      {
+        type: 'h2',
+        text: 'The Drive North From Umhlanga',
+      },
+      {
+        type: 'p',
+        text: "The N2 north of Umhlanga is one of the better drives in KwaZulu-Natal — the road climbs through cane fields and crosses the Tugela at the old pont before opening out onto the Zululand coastal plain. The turn-off to St Lucia and iSimangaliso is well-signposted. Leave Umhlanga by mid-morning, stop in Mtunzini for coffee, and arrive at St Lucia in time for lunch and an afternoon on the estuary before the tour that night. The drive back the following morning takes roughly the same time.",
+      },
+      {
+        type: 'h2',
+        text: 'The Season',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Nesting season runs November through January; hatchlings emerge from January through March.',
+          'Peak nesting activity is typically December and early January — but November tours are less crowded and the full season stretches ahead of you.',
+          'Leatherback sightings are rarer and not guaranteed; loggerhead encounters are reliable on a good November night.',
+          'The St Lucia estuary offers hippo and crocodile boat tours during the day — a sensible addition to any overnight trip.',
+          'Sodwana Bay, 90 minutes further north, is one of the top coral reef dive sites in Africa — worth extending the trip for certified divers.',
+        ],
+      },
+      {
+        type: 'blockquote',
+        text: '"We went on a Thursday in mid-November — quiet, just our family and two other couples. The guide found a loggerhead within fifteen minutes. She was enormous. My kids are teenagers and they went completely silent. I think that is the highest possible review."',
+      },
+      {
+        type: 'p',
+        text: "Umhlanga makes an excellent base for exploring the KwaZulu-Natal north coast — and the turtle tour is the reason November outranks every other month on a list of things worth doing within a few hours of the beach. The sea will be there when you get back.",
+      },
+    ],
+  },
+
+  {
+    slug: 'november-in-umhlanga',
+    title: "November in Umhlanga: Summer Without the Noise",
+    category: 'Travel',
+    excerpt: "By November, the sea has stopped making you think about it and started making you stay in it. The summer is fully here — warm, clear, and not yet crowded. This is the window.",
+    coverImage: 'https://pub-c515ece99fde425db8502f06def905f9.r2.dev/wp-content/uploads/2023/08/1-3.jpg',
+    publishedAt: '2026-11-26',
+    readingTime: 5,
+    body: [
+      {
+        type: 'p',
+        text: "In October you can feel summer approaching. In November it has arrived — and in Umhlanga, that arrival has a particular quality. The Indian Ocean is at 25–27 °C. The evenings are warm enough to eat outside without thinking about it. The restaurants are running at full capacity and enjoying it. The beach, in the last week of November, has the energy of a place that knows something good is coming — without yet having to manage the consequences. This is the best version of Umhlanga's summer, and it lasts for about six weeks.",
+      },
+      {
+        type: 'h2',
+        text: 'The Sea in November',
+      },
+      {
+        type: 'p',
+        text: "Water temperature in the high twenties is a qualitatively different thing from water temperature in the low twenties. By November, the Indian Ocean off Umhlanga has accumulated enough warmth that the sea stops being a destination and becomes a default — something you end up in several times a day without having planned it. The visibility is excellent ahead of the summer plankton bloom, the waves on Main Beach are consistent and gentle, and the marine life is at its most active. Dolphins are a near-daily presence inshore; the rocks around the lighthouse are worth a morning with a mask and fins.",
+      },
+      {
+        type: 'h2',
+        text: 'What the Town Feels Like',
+      },
+      {
+        type: 'p',
+        text: "Late November has a specific energy in Umhlanga — the town is awake and fully operational, but it has not yet had to absorb the volume that arrives from the second week of December. The restaurants are at their attentive best: fully staffed, creative with their menus, and still able to give you a window table on the night. The promenade in the late afternoon is busy without being a crowd-management exercise. Parking within two minutes of the beach is not yet something you need to plan around. It is summer on its own terms — which is a rarer thing than it sounds.",
+      },
+      {
+        type: 'h2',
+        text: 'The Afternoon Storms',
+      },
+      {
+        type: 'p',
+        text: "November brings the first of the KwaZulu-Natal summer thunderstorms — brief, theatrical, and often spectacular. They typically build over the Berea ridge through the early afternoon and arrive at the coast around 3 or 4 pm with a wind change, a darkening of the sky, and a rain that is as warm as the sea. Within an hour they are gone, the air is clean and 10 degrees cooler, and the beach empties and refills with people who had retreated to their apartments. The evening light after a November storm is some of the most vivid the coast produces.",
+      },
+      {
+        type: 'tip',
+        label: 'Work with the storms',
+        text: "Build the storm window into your day: late morning and early afternoon on the beach, a long lunch while the rain passes, and a late afternoon back on the sand when it clears. The sea after a November storm is calm, freshly lit, and usually free of jellyfish.",
+      },
+      {
+        type: 'h2',
+        text: 'What November Does Better Than December',
+      },
+      {
+        type: 'ul',
+        items: [
+          'Sea temperature at its sweetest point — warm enough to stay in all afternoon, without the high-summer heat overhead.',
+          'Restaurants bookable without a week\'s notice; tables outside; service that is glad to see you.',
+          'The beach still has space — your chosen spot, your towels, no negotiations.',
+          'Properties that will be fully booked from the 10th of December are available and well-priced.',
+          'The promenade at 6 pm as a walk rather than a procession.',
+          'A town that is fully in summer mode without having tipped into festive-season management.',
+        ],
+      },
+      {
+        type: 'h2',
+        text: 'The December Inflection Point',
+      },
+      {
+        type: 'p',
+        text: "Something changes around the 10th of December — a volume threshold that Umhlanga crosses every year around the same time. It is not that the town becomes unpleasant; it is simply that the ease disappears. Tables require booking. Parking requires planning. The beach requires arriving early. November sidesteps all of this. The same sea, the same restaurants, the same lighthouse at dusk — just without the queues. If you have flexibility in your schedule and have only ever visited in peak season, November is the most useful thing we can tell you about.",
+      },
+      {
+        type: 'blockquote',
+        text: '"We came for a long weekend at the end of November on a friend\'s recommendation. By the second afternoon we were changing our flights and staying the week. The sea was perfect, we got a table at Ile Maurice on two hours\' notice, and we had the promenade almost to ourselves at sunrise. We will not be making the same mistake of booking December again."',
+      },
+      {
+        type: 'p',
+        text: "The summer Umhlanga is famous for starts in November. The version without the crowds ends when December arrives. That window — warm, clear, easy — is exactly the right length for a week that feels like it lasted longer.",
+      },
+    ],
+  },
+
   // ── SEPTEMBER ──────────────────────────────────────────────────────────────
 
   {
