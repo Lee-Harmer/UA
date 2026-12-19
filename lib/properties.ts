@@ -2613,7 +2613,12 @@ export const complexes: Complex[] = [
         bedrooms: 3,
         bathrooms: 3,
         sleeps: 6,    // TODO: confirm
-        rates: [],    // TODO: add seasonal rates (shows "Rates on request" until then)
+        rates: [
+          { season: 'low',     label: 'Low Season',    perNight: 8500 },
+          { season: 'mid',     label: 'Mid Season',    perNight: 10000 },
+          { season: 'midplus', label: 'Mid+ Season',   perNight: 15000 },
+          { season: 'high',    label: 'High Season',   perNight: 10000 },
+        ],
         amenities: ['balcony', 'sea-views', 'pool', 'braai', 'undercover-parking'],
         nightsbridgeUrl: 'https://book.nightsbridge.com/23664?bbrtid=107',
         bookingFee: 650,
