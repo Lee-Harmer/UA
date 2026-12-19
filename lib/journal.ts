@@ -1589,6 +1589,95 @@ export const articles: JournalArticle[] = [
     ],
   },
 
+  // ── DECEMBER ───────────────────────────────────────────────────────────────
+
+  {
+    slug: 'christmas-in-umhlanga',
+    title: "Christmas in Umhlanga: How to Do the Festive Season Well",
+    category: 'Travel',
+    excerpt: "The town is full, the sea is warm, and the whole country seems to have come to the coast at once. Here is how to enjoy Umhlanga at its busiest — and still feel like you are on holiday.",
+    coverImage: 'https://pub-c515ece99fde425db8502f06def905f9.r2.dev/wp-content/uploads/2023/08/1-3.jpg',
+    publishedAt: '2026-12-19',
+    readingTime: 5,
+    body: [
+      {
+        type: 'p',
+        text: "By the third week of December, Umhlanga has fully changed gear. Cars with Gauteng plates line the side streets, the promenade is busy from first light, and every balcony along the beachfront seems to have a braai going by late afternoon. This is the South African summer holiday at full volume — and for all the talk of crowds, there is a reason so many families come back to it year after year. The sea is warm, the days are long, and the whole town has the easy, generous mood of a place where nobody has to be anywhere. The trick is simply to know how the festive season works, and to plan around it.",
+      },
+      {
+        type: 'h2',
+        text: 'Mornings Are Everything',
+      },
+      {
+        type: 'p',
+        text: "The single most useful thing to know about December in Umhlanga is that the day belongs to early risers. At 6 am the beach is cool, the light is soft and gold over the lighthouse, and the sand is yours to choose from. Swim, walk the promenade, have breakfast with a sea view — and by the time the main wave of beachgoers arrives around ten, you have already had the best part of the day. The midday hours are for shade, a long lunch, or the cool of the apartment. Late afternoon brings the second window: the heat softens, the crowds begin to drift home, and the beach takes on that unhurried, end-of-day feeling again.",
+      },
+      {
+        type: 'tip',
+        label: 'Swim between the flags',
+        text: "Umhlanga's main beaches are patrolled by lifeguards over the festive season, and the flags move with the conditions each day. Always swim between them, keep a close eye on children in the shore break, and ask the lifeguards if you are unsure about currents. If the wind swings to the north-east, watch out for bluebottles washed onto the sand.",
+      },
+      {
+        type: 'h2',
+        text: 'Book Ahead, Then Book Again',
+      },
+      {
+        type: 'p',
+        text: "In November you can walk into most Umhlanga restaurants on the night. In late December, that is no longer true. The popular spots in the Village and along the beachfront book out days in advance for dinner, and Christmas Eve, Christmas Day and New Year's Eve are often full weeks ahead. If there is a particular table you want — a sunset seat, a special occasion dinner, a family lunch for twelve — call as soon as you know your dates. For everything else, an early dinner at 6 pm is far easier to secure than the 8 pm rush, and the evening light is better anyway.",
+      },
+      {
+        type: 'h2',
+        text: 'A Self-Catering Christmas',
+      },
+      {
+        type: 'p',
+        text: "One of the quiet joys of a self-catering apartment at Christmas is that you get to do the day exactly your way. Some families keep it traditional, with a gammon and all the trimmings; many more go full coastal — prawns and line fish on the braai, a big salad, cold drinks on the balcony, and a swim between courses. Either way, a full kitchen and a sea view make Christmas lunch feel like an occasion without anyone having to leave the building.",
+      },
+      {
+        type: 'ul',
+        items: [
+          'Do your big Christmas shop early in the week — supermarkets get very busy on the 23rd and 24th.',
+          'Order seafood or a gammon in advance if you have your heart set on something specific.',
+          'Stock up on ice, water and cold drinks on arrival; you will go through more than you think.',
+          'Check what your apartment provides — braai, cooler box, beach umbrella — before you buy duplicates.',
+          'Keep Christmas Day simple: a morning swim, a long lunch, and an afternoon nap is a very good plan.',
+        ],
+      },
+      {
+        type: 'h2',
+        text: 'Getting Around',
+      },
+      {
+        type: 'p',
+        text: "Traffic is the one part of the festive season that tests everyone's patience. The roads into the Village, around Gateway and along the M4 slow considerably in the late morning and late afternoon. If you are staying close to the beach, the simplest solution is to park the car and walk — most of what you need is within reach on foot. For trips to the mall, go when it opens rather than in the afternoon. And for day trips up or down the coast, leave early and come home before the late-afternoon rush.",
+      },
+      {
+        type: 'h2',
+        text: 'Looking After Yourself in the Heat',
+      },
+      {
+        type: 'p',
+        text: "The December sun on the KwaZulu-Natal coast is stronger than many visitors expect, and the humidity can make a warm day feel considerably hotter. Sunscreen, hats and plenty of water are not optional, especially for children. The afternoon thunderstorms that roll in off the hills are part of the summer rhythm — usually short, often dramatic, and a welcome cool-down. When the lightning starts, leave the water and the beach and wait it out indoors; it rarely lasts long.",
+      },
+      {
+        type: 'h2',
+        text: 'Finding the Quiet Moments',
+      },
+      {
+        type: 'p',
+        text: "Even at the height of the season, Umhlanga has its calm corners. The boardwalk through the Umhlanga Lagoon Nature Reserve is cool and shaded in the morning. The northern end of the beach is noticeably quieter than the stretch below the lighthouse. And the hour after sunset, when families head in for dinner, the promenade empties out into something close to peaceful. The festive season is not about avoiding the crowd entirely — it is about knowing when to step out of it.",
+      },
+      {
+        type: 'blockquote',
+        text: '"We have spent Christmas in Umhlanga for six years running now. The kids still talk about the year we had prawns on the balcony and watched a thunderstorm come in over the sea during pudding. We swim at sunrise, do lunch at the apartment, and only go out once the day cools down. It has become our tradition."',
+      },
+      {
+        type: 'p',
+        text: "December in Umhlanga is busy, warm, loud and joyful — the coast at its most alive. Come with a plan, rise early, book what matters, and leave room for long afternoons that go nowhere in particular. From all of us at Umhlanga Accommodations, we wish you a very happy festive season, and we look forward to welcoming you to the coast.",
+      },
+    ],
+  },
+
   // ── SEPTEMBER ──────────────────────────────────────────────────────────────
 
   {
