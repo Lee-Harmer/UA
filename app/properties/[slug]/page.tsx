@@ -103,8 +103,14 @@ export default async function ComplexDetailPage({ params }: Props) {
               <div className="enquiry-card">
                 <p className="enquiry-card__title">Make an Enquiry</p>
                 <p className="enquiry-card__sub">
-                  From <strong style={{ color: 'var(--charcoal)', font: '600 1.1rem/1 var(--font-body)' }}>R{minRate.toLocaleString()}</strong>
-                  <span style={{ font: '400 0.82rem/1 var(--font-body)', color: 'var(--mid-grey)' }}> / night</span>
+                  {minRate > 0 ? (
+                    <>
+                      From <strong style={{ color: 'var(--charcoal)', font: '600 1.1rem/1 var(--font-body)' }}>R{minRate.toLocaleString()}</strong>
+                      <span style={{ font: '400 0.82rem/1 var(--font-body)', color: 'var(--mid-grey)' }}> / night</span>
+                    </>
+                  ) : (
+                    <strong style={{ color: 'var(--charcoal)', font: '600 1.1rem/1 var(--font-body)' }}>Rates on request</strong>
+                  )}
                 </p>
 
                 <a href="tel:+27315612012" className="enquiry-card__tel">

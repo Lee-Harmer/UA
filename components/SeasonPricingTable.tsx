@@ -14,8 +14,9 @@ interface SeasonPricingTableProps {
 export function SeasonPricingTable({ unit, complexSlug }: SeasonPricingTableProps) {
   const [open, setOpen] = useState(true);
 
-  const minRate = Math.min(...unit.rates.map((r) => r.perNight));
-  const maxRate = Math.max(...unit.rates.map((r) => r.perNight));
+  const hasRates = unit.rates.length > 0;
+  const minRate = hasRates ? Math.min(...unit.rates.map((r) => r.perNight)) : 0;
+  const maxRate = hasRates ? Math.max(...unit.rates.map((r) => r.perNight)) : 0;
 
   return (
     <div className={`unit-card${open ? ' is-open' : ''}`}>
@@ -51,7 +52,11 @@ export function SeasonPricingTable({ unit, complexSlug }: SeasonPricingTableProp
             </span>
           )}
           <span className="unit-card__price-preview">
-            R{minRate.toLocaleString()} – R{maxRate.toLocaleString()}<span style={{ fontWeight: 400, color: 'var(--mid-grey)', fontSize: '0.75rem' }}>/night</span>
+            {hasRates ? (
+              <>R{minRate.toLocaleString()} – R{maxRate.toLocaleString()}<span style={{ fontWeight: 400, color: 'var(--mid-grey)', fontSize: '0.75rem' }}>/night</span></>
+            ) : (
+              'Rates on request'
+            )}
           </span>
           {complexSlug && (
             <Link
@@ -101,14 +106,16 @@ export function SeasonPricingTable({ unit, complexSlug }: SeasonPricingTableProp
             )}
 
             {/* Pricing table */}
-            <div className="pricing-table">
-              {unit.rates.map((rate) => (
-                <div key={rate.season} className={`pricing-table__cell pricing-table__cell--header pricing-table__cell--${rate.season}`}>
-                  <span className="pricing-table__label">{rate.label}</span>
-                  <span className="pricing-table__value">R{rate.perNight.toLocaleString()}</span>
-                </div>
-              ))}
-            </div>
+            {hasRates && (
+              <div className="pricing-table">
+                {unit.rates.map((rate) => (
+                  <div key={rate.season} className={`pricing-table__cell pricing-table__cell--header pricing-table__cell--${rate.season}`}>
+                    <span className="pricing-table__label">{rate.label}</span>
+                    <span className="pricing-table__value">R{rate.perNight.toLocaleString()}</span>
+                  </div>
+                ))}
+              </div>
+            )}
             <div style={{ marginBottom: '1.25rem' }}>
               <Link href="/season-calendar" className="btn btn--outline" style={{ padding: '0.6rem 1.25rem', fontSize: '0.72rem' }}>
                 View season dates &amp; minimum stays →

@@ -35,7 +35,7 @@ export default async function UnitDetailPage({ params }: Props) {
   if (!result) notFound();
 
   const { complex, unit } = result;
-  const minRate = Math.min(...unit.rates.map((r) => r.perNight));
+  const minRate = unit.rates.length ? Math.min(...unit.rates.map((r) => r.perNight)) : 0;
   const similarUnits = getSimilarUnits(complex, unit, 3);
 
   return (
@@ -121,14 +121,20 @@ export default async function UnitDetailPage({ params }: Props) {
 
               {/* Pricing */}
               <h2 className="prop-detail__section-title">Seasonal Rates</h2>
-              <div className="pricing-table" style={{ marginBottom: '1rem' }}>
-                {unit.rates.map((rate) => (
-                  <div key={rate.season} className={`pricing-table__cell pricing-table__cell--header pricing-table__cell--${rate.season}`}>
-                    <span className="pricing-table__label">{rate.label}</span>
-                    <span className="pricing-table__value">R{rate.perNight.toLocaleString()}</span>
-                  </div>
-                ))}
-              </div>
+              {unit.rates.length > 0 ? (
+                <div className="pricing-table" style={{ marginBottom: '1rem' }}>
+                  {unit.rates.map((rate) => (
+                    <div key={rate.season} className={`pricing-table__cell pricing-table__cell--header pricing-table__cell--${rate.season}`}>
+                      <span className="pricing-table__label">{rate.label}</span>
+                      <span className="pricing-table__value">R{rate.perNight.toLocaleString()}</span>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p className="prop-detail__description" style={{ marginBottom: '1rem' }}>
+                  Rates on request. Please get in touch for pricing and availability.
+                </p>
+              )}
               <div style={{ marginBottom: '2rem' }}>
                 <Link href="/season-calendar" className="btn btn--outline" style={{ padding: '0.6rem 1.25rem', fontSize: '0.72rem' }}>
                   View season dates &amp; minimum stays →
@@ -214,8 +220,14 @@ export default async function UnitDetailPage({ params }: Props) {
               <div className="enquiry-card">
                 <p className="enquiry-card__title">Make an Enquiry</p>
                 <p className="enquiry-card__sub">
-                  From <strong style={{ color: 'var(--charcoal)', font: '600 1.1rem/1 var(--font-body)' }}>R{minRate.toLocaleString()}</strong>
-                  <span style={{ font: '400 0.82rem/1 var(--font-body)', color: 'var(--mid-grey)' }}> / night</span>
+                  {minRate > 0 ? (
+                    <>
+                      From <strong style={{ color: 'var(--charcoal)', font: '600 1.1rem/1 var(--font-body)' }}>R{minRate.toLocaleString()}</strong>
+                      <span style={{ font: '400 0.82rem/1 var(--font-body)', color: 'var(--mid-grey)' }}> / night</span>
+                    </>
+                  ) : (
+                    <strong style={{ color: 'var(--charcoal)', font: '600 1.1rem/1 var(--font-body)' }}>Rates on request</strong>
+                  )}
                 </p>
 
                 {unit.nightsbridgeUrl && (
@@ -302,7 +314,7 @@ export default async function UnitDetailPage({ params }: Props) {
 
 // Inline card for similar units - shows image, name, beds/sleeps, from price, link
 function SimilarUnitCard({ complex, unit }: { complex: import('@/lib/properties').Complex; unit: import('@/lib/properties').Unit }) {
-  const minRate = Math.min(...unit.rates.map((r) => r.perNight));
+  const minRate = unit.rates.length ? Math.min(...unit.rates.map((r) => r.perNight)) : 0;
   const coverImg = unit.images[0] ?? complex.coverImage;
 
   return (
@@ -323,7 +335,7 @@ function SimilarUnitCard({ complex, unit }: { complex: import('@/lib/properties'
         <h3 className="prop-card__name">{unit.name}</h3>
         <div className="prop-card__meta">
           <span className="prop-card__price"><strong>{unit.bedrooms} bed</strong> · Sleeps {unit.sleeps}</span>
-          <span className="prop-card__price">From <strong>R{minRate.toLocaleString()}</strong>/night</span>
+          <span className="prop-card__price">{minRate > 0 ? <>From <strong>R{minRate.toLocaleString()}</strong>/night</> : <strong>Rates on request</strong>}</span>
         </div>
       </div>
     </Link>

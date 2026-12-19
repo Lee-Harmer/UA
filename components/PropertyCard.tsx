@@ -47,8 +47,14 @@ export function PropertyCard({ complex }: PropertyCardProps) {
 
         <div className="prop-card__meta">
           <div className="prop-card__price">
-            From <strong>R{minRate.toLocaleString()}</strong>
-            <span style={{ fontSize: '0.75rem', color: 'var(--mid-grey)' }}> / night</span>
+            {minRate > 0 ? (
+              <>
+                From <strong>R{minRate.toLocaleString()}</strong>
+                <span style={{ fontSize: '0.75rem', color: 'var(--mid-grey)' }}> / night</span>
+              </>
+            ) : (
+              <strong>Rates on request</strong>
+            )}
           </div>
           <span className="prop-card__arrow">
             View <ArrowRight size={13} />

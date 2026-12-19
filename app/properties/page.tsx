@@ -54,7 +54,7 @@ const ALL_AMENITY_KEYS = Object.keys(AMENITIES) as AmenityKey[];
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
 function unitMinRate(unit: Unit): number {
-  return Math.min(...unit.rates.map((r) => r.perNight));
+  return unit.rates.length ? Math.min(...unit.rates.map((r) => r.perNight)) : 0;
 }
 
 // ─── UnitCard ─────────────────────────────────────────────────────────────────
@@ -92,8 +92,14 @@ function UnitCard({ complex, unit }: { complex: Complex; unit: Unit }) {
         </p>
         <div className="prop-card__meta">
           <div className="prop-card__price">
-            From <strong>R{minRate.toLocaleString()}</strong>
-            <span style={{ fontSize: '0.75rem', color: 'var(--mid-grey)' }}> / night</span>
+            {minRate > 0 ? (
+              <>
+                From <strong>R{minRate.toLocaleString()}</strong>
+                <span style={{ fontSize: '0.75rem', color: 'var(--mid-grey)' }}> / night</span>
+              </>
+            ) : (
+              <strong>Rates on request</strong>
+            )}
           </div>
           <span className="prop-card__arrow">
             View <ArrowRight size={13} />
@@ -227,6 +233,7 @@ function PropertiesContent() {
     filteredComplexes = filteredComplexes.filter((c) =>
       c.units.some((u) => {
         const rate = unitMinRate(u);
+        if (rate === 0) return false; // no rates yet, can't match a price filter
         if (minPrice !== null && rate < minPrice) return false;
         if (maxPrice !== null && rate > maxPrice) return false;
         return true;
@@ -265,6 +272,7 @@ function PropertiesContent() {
           .filter((u) => {
             if (guests !== null && (guests === 8 ? u.sleeps < 8 : u.sleeps !== guests)) return false;
             const rate = unitMinRate(u);
+            if ((minPrice !== null || maxPrice !== null) && rate === 0) return false;
             if (minPrice !== null && rate < minPrice) return false;
             if (maxPrice !== null && rate > maxPrice) return false;
             if (
